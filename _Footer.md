@@ -1,1 +1,0 @@
-# ![](https://elisdn.ru/upload/media/images/posts/seokeys/copypaste-everywhere.jpg)
